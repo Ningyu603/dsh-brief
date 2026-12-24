@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>企业碳盘查报告（内部审定稿） · 海城水泥有限公司（示例） · 2025</title>
+<style>
+  *{box-sizing:border-box}
+  body{font-family:"Microsoft YaHei","Segoe UI",sans-serif;color:#1b2733;line-height:1.75;margin:0;background:#eef2f6}
+  .page{max-width:1120px;margin:24px auto;background:#fff;padding:42px 56px 60px;box-shadow:0 2px 18px rgba(0,0,0,.08)}
+  h1{font-size:27px;margin:0 0 4px;letter-spacing:.04em} h2{font-size:18px;margin:30px 0 10px;color:#155e45;border-bottom:2px solid #2f7d5c;padding-bottom:5px}
+  h3{font-size:14.5px;margin:18px 0 7px;color:#1b4e3d} h4{font-size:13px;margin:14px 0 5px;color:#385347}
+  p{margin:7px 0} .sub{color:#5d6c79;font-size:12.5px} .small{font-size:11.5px;color:#5d6c79;line-height:1.65}
+  .cover{border:1px solid #cfd9e2;border-top:6px solid #2f7d5c;padding:26px 30px;margin-bottom:24px;background:linear-gradient(180deg,#f7fbf9,#fff)}
+  .cover .tagline{color:#2f7d5c;font-weight:600;letter-spacing:.16em;font-size:12px;margin-bottom:8px}
+  .meta{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:18px}
+  .meta div{border:1px solid #d7e0e7;padding:8px 10px;background:#fff} .meta b{display:block;font-size:11px;color:#71808c;font-weight:400} .meta span{font-size:12.5px;font-weight:600}
+  .note{background:#fff8e6;border-left:4px solid #d9a441;padding:10px 14px;margin:12px 0;font-size:12.5px}
+  .oknote{background:#f0faf5;border-left:4px solid #2f7d5c;padding:10px 14px;margin:12px 0;font-size:12.5px}
+  .kpi{display:flex;gap:10px;margin:14px 0} .kpi div{flex:1;border:1px solid #cfd9e2;padding:10px 12px;background:#fbfdfc} .kpi b{display:block;font-size:21px;color:#155e45;font-family:Consolas,monospace} .kpi span{font-size:11px;color:#71808c}
+  table{border-collapse:collapse;width:100%;font-size:11.8px;margin:9px 0 14px;page-break-inside:auto}
+  th,td{border:1px solid #c8d3dc;padding:5px 7px;text-align:left;vertical-align:top} th{background:#edf5f1;color:#214f40;font-weight:600}
+  tr{page-break-inside:avoid} td.n{text-align:right;font-family:Consolas,monospace;white-space:nowrap}
+  pre{background:#f6f8fa;border:1px solid #d7e0e7;padding:10px 12px;white-space:pre-wrap;font-size:11.5px;line-height:1.65;font-family:Consolas,"Microsoft YaHei",monospace;page-break-inside:avoid}
+  ul,ol{margin:6px 0 10px 22px;padding:0} li{margin:4px 0}
+  .toc{columns:2;column-gap:30px;font-size:12px;color:#385347;border:1px solid #d7e0e7;padding:12px 18px;background:#fbfdfc}
+  .footer{margin-top:28px;border-top:1px solid #cfd9e2;padding-top:10px;font-size:10.5px;color:#71808c}
+  .cover-page{min-height:235mm;display:flex;flex-direction:column;justify-content:space-between;padding:10mm 4mm 4mm;border-top:10px solid #1f5f46;background:#fff}
+  .cover-top{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:#2f7d5c;letter-spacing:.12em}
+  .cover-top .brand{font-weight:700;font-size:14px} .cover-top .conf{border:1px solid #2f7d5c;padding:2px 8px;color:#2f7d5c;font-size:11px}
+  .cover-main{padding:22mm 0 8mm}
+  .cover-main .kicker{font-size:13px;color:#5d6c79;letter-spacing:.28em;margin-bottom:14px}
+  .cover-main h1{font-size:34px;line-height:1.35;margin:0 0 10px;color:#123c2d;letter-spacing:.08em}
+  .cover-main .status{display:inline-block;border:1px solid #2f7d5c;border-radius:3px;padding:3px 12px;font-size:12px;color:#1f5f46;margin-bottom:18px}
+  .cover-main .company{font-size:22px;font-weight:700;color:#1b2733;margin-top:8px}
+  .cover-main .period{font-size:15px;color:#5d6c79;margin-top:6px}
+  .cover-meta{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 28px;border-top:1px solid #cfd9e2;padding-top:14px;font-size:12px}
+  .cover-meta div{display:flex;gap:8px;border-bottom:1px dotted #d7e0e7;padding-bottom:5px}
+  .cover-meta b{min-width:86px;color:#71808c;font-weight:400} .cover-meta span{color:#1b2733;font-weight:600}
+  .cover-foot{font-size:11px;color:#71808c;border-top:1px solid #cfd9e2;padding-top:10px;line-height:1.7}
+  .toc-page,.approval-page,.abstract-page{padding-top:4mm}
+  .page-title{font-size:22px;color:#123c2d;letter-spacing:.08em;margin:0 0 14px;padding-bottom:7px;border-bottom:2px solid #2f7d5c}
+  .doc-control{margin-top:18px;border:1px solid #cfd9e2;padding:10px 14px;background:#fbfdfc}
+  .doc-control h3{margin:0 0 6px;font-size:13px;color:#155e45}
+  .doc-control table{margin:0;font-size:11.5px}
+  .approval-table td,.approval-table th{padding:9px 10px} .approval-table .sign{height:34px}
+  .sig-line{margin-top:18px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;font-size:12px;color:#385347}
+  .sig-line div{border-top:1px solid #71808c;padding-top:6px}
+  .abstract-box{border:1px solid #cfd9e2;background:#f7fbf9;padding:12px 16px;font-size:12px;line-height:1.85}
+  @media print{body{background:#fff} .page{box-shadow:none;margin:0;padding:0;max-width:none} h2{page-break-before:always;page-break-after:avoid} h3{page-break-after:avoid} table,pre,.kpi{page-break-inside:avoid} .cover-page,.toc-page,.approval-page{page-break-after:always} .cover-page{min-height:235mm}}
+.toc div{display:flex;justify-content:space-between;gap:8px} .toc-no{color:#71808c;font-family:Consolas,monospace}</style></head><body><div class="page">
+<div class="cover-page">
+  <div class="cover-top">
+    <div class="brand">8795 · 企业碳管理</div>
+    <div class="conf">内部资料</div>
+  </div>
+  <div class="cover-main">
+    <div class="kicker">企业温室气体排放盘查</div>
+    <h1>企业碳盘查报告</h1>
+    <div class="status">内部审定稿</div>
+    <div class="company">海城水泥有限公司（示例）</div>
+    <div class="period">2025 年度 · 2025-01-01 至 2025-12-31</div>
+  </div>
+  <div class="cover-meta">
+    <div><b>报告编号</b><span>WFR20261224112954</span></div>
+    <div><b>文件状态</b><span>内部审定稿</span></div>
+    <div><b>企业 / 项目</b><span>海城水泥有限公司（示例）</span></div>
+    <div><b>盘查年度</b><span>2025 年</span></div>
+    <div><b>用途</b><span>内部管理</span></div>
+    <div><b>电网区域</b><span>辽宁</span></div>
+    <div><b>行业</b><span>水泥 / 建材</span></div>
+    <div><b>工艺路线</b><span>新型干法熟料 + 水泥粉磨</span></div>
+    <div><b>编制</b><span>张工</span></div>
+    <div><b>复核</b><span>王工</span></div>
+    <div><b>批准</b><span>王工</span></div>
+    <div><b>生成日期</b><span>2026-12-24 11:29:54</span></div>
+    <div><b>密级</b><span>内部</span></div>
+    <div><b>分发范围</b><span>内部管理</span></div>
+  </div>
+  <div class="cover-foot">
+    本报告由 8795 企业碳管理平台根据企业提供的数据自动汇总，用于企业内部管理和第三方核查准备；报告不是第三方核查结论，不构成认证、鉴证或保证。正式报送须按现行行业核算/核查指南和主管部门要求修订。
+  </div>
+</div>
+<div class="toc-page">
+  <div class="page-title">目录</div>
+  <div class="toc">
+    <div><span>一、项目概况与盘查目的</span><span class="toc-no">4</span></div><div><span>二、核算边界（组织 / 设施）</span><span class="toc-no">5</span></div>
+    <div><span>三、工艺路线与排放源识别</span><span class="toc-no">6</span></div><div><span>四、活动数据与数据质量</span><span class="toc-no">7</span></div>
+    <div><span>五、排放核算结果</span><span class="toc-no">8</span></div><div><span>六、因子与依据</span><span class="toc-no">9</span></div>
+    <div><span>七、质量复核、AI 辅助与人工确认</span><span class="toc-no">11</span></div><div><span>八、核查准备清单</span><span class="toc-no">12</span></div>
+    <div><span>九、局限性、改进建议与下一年度</span><span class="toc-no">13</span></div><div><span>十、声明</span><span class="toc-no">14</span></div>
+    <div><span>附录A 逐行计算明细</span><span class="toc-no">15</span></div><div><span>附录B 数据来源与凭证索引</span><span class="toc-no">16</span></div>
+  </div>
+  <div class="doc-control">
+    <h3>文件控制</h3>
+    <table>
+      <tr><th>报告编号</th><td>WFR20261224112954</td><th>文件状态</th><td>内部审定稿</td></tr>
+      <tr><th>企业 / 项目</th><td>海城水泥有限公司（示例）</td><th>盘查年度</th><td>2025</td></tr>
+      <tr><th>盘查期间</th><td>2025-01-01 至 2025-12-31</td><th>用途</th><td>内部管理</td></tr>
+      <tr><th>编制</th><td>张工</td><th>复核</th><td>王工</td></tr>
+      <tr><th>批准</th><td>王工</td><th>生成日期</th><td>2026-12-24 11:29:54</td></tr>
+      <tr><th>分发范围</th><td>内部管理</td><th>密级</th><td>内部</td></tr>
+    </table>
+  </div>
+  <div class="note"><b>使用边界：</b>本报告用于企业内部管理与核查准备，<b>不是第三方核查结论，不构成认证、鉴证或保证</b>。报告中的大模型辅助内容仅作为复核建议，未作为核算依据。</div>
+</div>
+<div class="approval-page">
+  <div class="page-title">报告编制与批准</div>
+  <table class="approval-table">
+    <thead><tr><th>角色</th><th>姓名</th><th>日期</th><th>意见 / 签字</th></tr></thead>
+    <tbody>
+      <tr><td>编制</td><td>张工</td><td>2026/12/24 11:29:37</td><td class="sign"></td></tr>
+      <tr><td>复核</td><td>王工</td><td>2026/12/24 11:29:49</td><td class="sign"></td></tr>
+      <tr><td>批准</td><td>王工</td><td>2026/12/24 11:30:00</td><td class="sign"></td></tr>
+    </tbody>
+  </table>
+  <p class="small">本报告由企业在 8795 工作台完成边界、工艺源、活动数据、核算、复核与报告批准后生成。报告数据真实性、完整性和边界判断由企业负责；大模型辅助内容仅作为复核建议，未作为核算依据。</p>
+  <div class="sig-line"><div>编制人签字</div><div>复核人签字</div><div>批准人签字</div></div>
+</div>
+
+<h2>一、项目概况与盘查目的</h2>
+<p>海城水泥有限公司（示例）（2025 年度）本次盘查用途为 <b>内部管理</b>，采用行业路径「水泥 / 建材 / 新型干法熟料 + 水泥粉磨」。盘查期间为 2025-01-01 至 2025-12-31。本报告以企业自己提供的活动数据、凭证/台账和本地因子库为基础，经固定程序逐行计算，并由人工在边界、工艺源、数据、复核和报告环节确认。</p>
+<p>本报告同时披露范围二的位置法结果和市场法结果。排放量最大的单个源为「熟料工艺过程」（396000.0000 tCO2e，占位置法合计 54.1%）。</p>
+<h3>盘查结论（内部）</h3>
+<div class="oknote">在上述边界、数据和因子条件下，按位置法计算的 2025 年度排放合计为 <b>731772.2700 tCO2e</b>，其中范围一 <b>679548.2700 tCO2e</b>、范围二 <b>52224.0000 tCO2e</b>；按市场法计算的合计为 <b>731772.2700 tCO2e</b>，其中范围二（市场法）52224.0000 tCO2e。该结论为内部盘查结论，不替代第三方核查结论。</div>
+
+<h2>二、核算边界（组织 / 设施）</h2>
+<h3>2.1 组织边界</h3>
+<table class=''><thead><tr><th>组织单元/法人</th><th>统一社会信用代码/标识</th><th>控制关系</th><th>纳入</th><th>说明/证明文件</th></tr></thead><tbody><tr><td>海城水泥E2E测试（虚构）</td><td>E2E01</td><td>运营控制</td><td>是</td><td>虚构测试企业</td></tr></tbody></table>
+<h3>2.2 设施边界</h3>
+<table class=''><thead><tr><th>设施/厂区</th><th>位置</th><th>设施类型</th><th>纳入</th><th>说明/排除理由</th></tr></thead><tbody><tr><td>熟料烧成线</td><td>厂区北</td><td>生产线</td><td>是</td><td>1#/2#回转窑</td></tr><tr><td>水泥粉磨站</td><td>厂区南</td><td>生产线</td><td>是</td><td>1#/2#水泥磨</td></tr><tr><td>辅助系统</td><td>厂区</td><td>工序</td><td>是</td><td>空压、燃气锅炉、办公</td></tr></tbody></table>
+<p class="small">组织边界按控制权/运营控制/租赁关系判断；设施边界按厂区、生产线、机组、工序划分。未纳入的单元/设施已在表中注明原因，后续年度新增或退出应重新锁定边界版本。</p>
+
+<h2>三、工艺路线与排放源识别</h2>
+<p>所选工艺路线：<b>新型干法熟料 + 水泥粉磨</b>。熟料工艺过程（碳酸盐分解）+ 煤粉燃烧 + 外购电热。</p>
+<p>工艺库共列出 <b>7</b> 个应识别排放源；本次纳入 <b>7</b> 个、未纳入 <b>0</b> 个。未纳入项须确认本企业不涉及；纳入项在阶段3逐一填数。</p>
+<table class=''><thead><tr><th>排放源</th><th>范围</th><th>类别</th><th>纳入</th><th>数据来源提示</th><th>因子/状态</th></tr></thead><tbody><tr><td>熟料工艺过程</td><td>范围一</td><td>工艺过程</td><td>是</td><td>熟料产量 / 生产月报</td><td>CEMENT_CLINKER_PC · 0.528 tCO2e/t</td></tr><tr><td>煤粉燃烧</td><td>范围一</td><td>燃料燃烧</td><td>是</td><td>煤粉消耗 / 采购结算单</td><td>COAL_BITUMINOUS · 2.2454 tCO2/t</td></tr><tr><td>替代原料碳酸盐分解</td><td>范围一</td><td>工艺过程</td><td>是</td><td>替代原料投料台账（按石灰石类投料量）</td><td>CBNT_CACO3 · 0.44 tCO2e/t</td></tr><tr><td>天然气燃烧</td><td>范围一</td><td>燃料燃烧</td><td>是</td><td>燃气结算单</td><td>GAS_NG · 21.8403 tCO2/万m3</td></tr><tr><td>柴油燃烧</td><td>范围一</td><td>移动源</td><td>是</td><td>加油发票 / 油耗台账</td><td>DIESEL · 3.1606 tCO2/t</td></tr><tr><td>外购电力</td><td>范围二</td><td>外购电力</td><td>是</td><td>电费单 / 关口表</td><td>GRID_LN · 4.878 tCO2/万kWh</td></tr><tr><td>外购热力 / 蒸汽</td><td>范围二</td><td>外购热力/蒸汽</td><td>是</td><td>热力/蒸汽结算单</td><td>STEAM · 0.11 tCO2/GJ</td></tr></tbody></table>
+
+<h2>四、活动数据与数据质量</h2>
+<p>活动数据共 7 行，来源如下：</p>
+<table class=''><thead><tr><th>项目</th><th>数量</th><th>说明</th></tr></thead><tbody><tr><td>纳入排放源</td><td class='n'>7</td><td>已勾选并纳入核算</td></tr><tr><td>未纳入排放源</td><td class='n'>0</td><td>工艺库中有但本企业未勾选</td></tr><tr><td>发票/账单</td><td class='n'>5</td><td>L1 级凭证</td></tr><tr><td>台账/结算单</td><td class='n'>2</td><td>L2 级凭证</td></tr><tr><td>计量表</td><td class='n'>0</td><td>现场计量</td></tr><tr><td>估算</td><td class='n'>0</td><td>需在备注写估算方法</td></tr><tr><td>不适用/零</td><td class='n'>0</td><td>确认本企业不涉及</td></tr><tr><td>手填因子</td><td class='n'>0</td><td>需核对现行指南/实测依据</td></tr></tbody></table>
+<p class="small">发票/账单、台账/结算单、计量表优先作为凭证；估算值必须在备注写估算方法，且不得写成实测值。数据来源和凭证号逐行见附录B。</p>
+
+<h2>五、排放核算结果</h2>
+<div class="kpi">
+  <div><span>范围一</span><b>679548.2700</b>tCO2e</div>
+  <div><span>范围二 · 位置法</span><b>52224.0000</b>tCO2e</div>
+  <div><span>范围二 · 市场法</span><b>52224.0000</b>tCO2e</div>
+  <div><span>合计 · 位置法</span><b>731772.2700</b>tCO2e</div>
+  <div><span>合计 · 市场法</span><b>731772.2700</b>tCO2e</div>
+</div>
+<h3>5.1 范围一构成</h3>
+<table class=''><thead><tr><th>范围一类别</th><th>排放量 tCO2e</th><th>占范围一比例</th></tr></thead><tbody><tr><td>燃料燃烧</td><td class='n'>276000.0900</td><td class='n'>40.6%</td></tr><tr><td>移动源</td><td class='n'>948.1800</td><td class='n'>0.1%</td></tr><tr><td>工艺过程</td><td class='n'>402600.0000</td><td class='n'>59.2%</td></tr><tr><td>逸散排放</td><td class='n'>0</td><td class='n'>0.0%</td></tr></tbody></table>
+<h3>5.2 范围二与合计（两法）</h3>
+<table class=''><thead><tr><th>口径</th><th>排放量 tCO2e</th><th>说明</th></tr></thead><tbody><tr><td>范围二 · 位置法</td><td class='n'>52224.0000</td><td>外购电量×区域电网因子 + 外购热力/蒸汽</td></tr><tr><td>范围二 · 市场法</td><td class='n'>52224.0000</td><td>位置法基础上扣减有绿证/合同的绿电交易电量</td></tr><tr><td>合计 · 位置法</td><td class='n'>731772.2700</td><td>范围一 + 范围二位置法</td></tr><tr><td>合计 · 市场法</td><td class='n'>731772.2700</td><td>范围一 + 范围二市场法</td></tr></tbody></table>
+<p class="small">外购电量 8000 万kWh，其中有绿证/合同的绿电交易电量 0 万kWh；市场法仅扣减该部分，不重复计入总电量。</p>
+
+<h2>六、因子与依据</h2>
+<p>因子优先采用本地官方因子库；缺默认因子的工艺不自动估算，必须由人工填入因子值与依据并在复核阶段核对。本次使用的因子如下：</p>
+<table class=''><thead><tr><th>因子编号/类型</th><th>因子名称</th><th>因子值</th><th>单位</th><th>数据年</th><th>来源包</th><th>出处/依据</th></tr></thead><tbody><tr><td>CEMENT_CLINKER_PC</td><td>硅酸盐水泥熟料（工艺过程）</td><td class='n'>0.528</td><td>tCO2e/t</td><td>2024</td><td>official_2024_national_process</td><td class='small'>国家温室气体排放因子数据库（2024年行业企业版）工业生产过程：硅酸盐水泥熟料 0.528 tCO2/t</td></tr><tr><td>COAL_BITUMINOUS</td><td>一般烟煤燃烧（国家因子库2024）</td><td class='n'>2.2454</td><td>tCO2/t</td><td>2024</td><td>official_2024_national_fuel</td><td class='small'>国家温室气体排放因子数据库（2024年行业企业版）燃料燃烧·化石燃料：一般烟煤 94.6 tCO2/TJ（IPCC 2006 清单指南缺省值）</td></tr><tr><td>CBNT_CACO3</td><td>方解石、文石和石灰石（CaCO₃） 分解（碳酸盐使用）</td><td class='n'>0.44</td><td>tCO2e/t</td><td>2024</td><td>official_2024_national_process</td><td class='small'>国家温室气体排放因子数据库（2024年行业企业版）工业生产过程：方解石、文石和石灰石（CaCO₃） 0.44 tCO2/t</td></tr><tr><td>GAS_NG</td><td>天然气燃烧（国家因子库2024）</td><td class='n'>21.8403</td><td>tCO2/万m3</td><td>2024</td><td>official_2024_national_fuel</td><td class='small'>国家温室气体排放因子数据库（2024年行业企业版）燃料燃烧·化石燃料：天然气 56.1 tCO2/TJ（IPCC 2006 清单指南缺省值）</td></tr><tr><td>DIESEL</td><td>柴油燃烧（国家因子库2024）</td><td class='n'>3.1606</td><td>tCO2/t</td><td>2024</td><td>official_2024_national_fuel</td><td class='small'>国家温室气体排放因子数据库（2024年行业企业版）燃料燃烧·化石燃料：柴油 74.1 tCO2/TJ（IPCC 2006 清单指南缺省值）</td></tr><tr><td>GRID_LN</td><td>辽宁电力平均二氧化碳排放因子（2023年）</td><td class='n'>4.878</td><td>tCO2/万kWh</td><td>2023</td><td>official_2023_grid</td><td class='small'>生态环境部、国家统计局公告 2025 年第 47 号，附件《2023年电力二氧化碳排放因子》表3 省级电力平均二氧化碳排放因子，辽宁 0.4878 kgCO2/kWh（官网 PDF 逐字核对）</td></tr><tr><td>STEAM</td><td>外购热力/蒸汽（官方推荐值）</td><td class='n'>0.11</td><td>tCO2/GJ</td><td>2023</td><td>official_2023_fuel</td><td class='small'>GB/T 32151 行业指南与各省环评技术导则通用推荐值：热力排放因子无实测数据时取 0.11 tCO2/GJ</td></tr></tbody></table>
+<h3>6.1 标准与指南框架</h3>
+<ul><li><b>GB/T 32150-2025</b> 工业企业温室气体排放核算和报告通则</li><li><b>GB/T 32151 系列</b> 行业温室气体排放核算与报告标准（按行业分册）</li><li><b>CETS-AG-01.01-V04-2026</b> 企业温室气体排放核算与报告指南 发电设施</li><li><b>环办气候函〔2025〕27号</b> 企业温室气体排放核算与报告指南 钢铁行业（CETS-AG-03.01-V01-2024）</li><li><b>环办气候函〔2024〕321号</b> 企业温室气体排放核算与报告指南 水泥行业、铝冶炼行业（CETS-AG-02.01/04.01-V01-2024）</li><li><b>省级温室气体清单编制指南（2025年版）</b> 生态环境部办公厅2026-01-04印发；电石、甲醇、乙烯、合成氨等工艺过程核算方法</li><li><b>发改办气候〔2013〕2526号/〔2014〕2920号/〔2015〕1722号</b> 24个行业企业温室气体排放核算方法与报告指南（历史方法框架，按现行指南更新）</li><li><b>国家温室气体排放因子数据库（2024行业企业版）</b> 燃烧、工艺过程与碳酸盐因子</li></ul>
+<h3>6.2 口径说明</h3>
+<ul><li>范围二同时计算位置法与市场法：位置法=外购电量×区域电网因子；市场法=（外购电量-绿电交易电量）×区域电网因子+绿电×0。</li><li>行业工艺路线用于识别排放源；具体年度因子、边界和报告表式仍以现行行业指南和主管部门要求为准。</li><li>标“缺默认因子”的工艺：必须按现行行业指南或实测值填入因子与依据，未填时核算闸门不通过。</li></ul>
+
+<h2>七、质量复核、AI 辅助与人工确认</h2>
+<h3>7.1 程序检查结果</h3>
+<ul><li>无</li></ul>
+<h3>7.2 人工复核勾选</h3>
+<table class=''><thead><tr><th>复核项</th><th>状态</th></tr></thead><tbody><tr><td>数据与发票/台账/计量记录一致，期间不重叠</td><td>已确认</td></tr><tr><td>因子年度、来源体系、手填因子依据已核对</td><td>已确认</td></tr><tr><td>异常、估算、缺项已解释，未把估算写成实测</td><td>已确认</td></tr><tr><td>边界与工艺路线完整，排放源无遗漏</td><td>已确认</td></tr></tbody></table>
+<h3>7.3 各环节确认记录</h3>
+<table class=''><thead><tr><th>环节</th><th>确认人</th><th>确认时间</th><th>意见/备注</th></tr></thead><tbody><tr><td>边界与项目信息</td><td>张工</td><td>2026/12/24 11:29:25</td><td>—</td></tr><tr><td>工艺路线与排放源</td><td>张工</td><td>2026/12/24 11:29:31</td><td>—</td></tr><tr><td>活动数据</td><td>张工</td><td>2026/12/24 11:29:37</td><td>—</td></tr><tr><td>质量复核</td><td>王工</td><td>2026/12/24 11:29:49</td><td>—</td></tr><tr><td>报告批准</td><td>王工</td><td>2026/12/24 11:30:00</td><td>—</td></tr><tr><td>归档</td><td>—</td><td>—</td><td>—</td></tr></tbody></table>
+<h3>7.4 大模型辅助记录</h3>
+<p class="small">本次未使用大模型辅助。</p>
+
+<h2>八、核查准备清单</h2>
+<table class=''><thead><tr><th>资料/底稿</th><th>状态</th><th>说明</th></tr></thead><tbody><tr><td>组织边界/设施边界表</td><td>已具备</td><td>本报告第二章；边界变更需附证明</td></tr><tr><td>工艺路线与排放源清单</td><td>已具备</td><td>本报告第三章；未纳入源需书面说明</td></tr><tr><td>活动数据与凭证索引</td><td>已具备</td><td>本报告附录B；发票/台账/计量记录原件另附</td></tr><tr><td>因子与依据</td><td>已具备</td><td>本报告第六章；手填因子需附指南条款/检测报告</td></tr><tr><td>逐行计算表</td><td>已具备</td><td>本报告附录A；可与核查工作底稿交叉核对</td></tr><tr><td>复核与整改记录</td><td>已具备</td><td>本报告第七章；不符合项闭环后归档</td></tr><tr><td>核查工作底稿</td><td>随软件下载</td><td>templates\碳盘查核查工作底稿_v1.xlsx；表4-1~4-97为作者底稿，不是官方原表，正式表式按现行指南替换</td></tr><tr><td>2026 现行依据</td><td>需按行业核对</td><td>2026年工作通知；发电 V04-2026/V02-2026；钢铁/水泥/铝冶炼现行指南；2024年条例</td></tr></tbody></table>
+
+<h2>九、局限性、改进建议与下一年度</h2>
+<ul><li>范围二同时披露位置法和市场法；对外报送或履约时按适用规则选择口径，不得混用两法结果。</li><li>本报告未纳入范围三；如涉及供应链/产品碳足迹，另行按 PCF/范围三方法核算。</li></ul>
+<p><b>下一年度待办：</b>重新锁定组织/设施边界（新增、退出、租赁、外包）；更新当年官方因子和行业指南；替换估算数据；补充缺失工艺因子的实测/指南依据；重新走 7 步流程并保留版本。</p>
+
+<h2>十、声明</h2>
+<p>本报告由 8795 企业碳管理平台自动汇总，数据真实性、完整性和边界判断由企业负责。报告中的大模型辅助内容仅作为复核建议，未作为核算依据。本报告不是第三方核查结论，不构成认证、鉴证或保证；用于合规报送或第三方核查时，应按现行行业指南和主管部门要求补充、修订并履行相应程序。</p>
+
+<h2>附录A 逐行计算明细</h2>
+<table class=''><thead><tr><th>排放源</th><th>范围</th><th>类别</th><th>数量</th><th>单位</th><th>因子值</th><th>因子名称</th><th>排放 tCO2e</th><th>数据来源</th><th>备注/依据</th><th>证据编号</th></tr></thead><tbody><tr><td>熟料工艺过程</td><td>范围一</td><td>工艺过程</td><td class='n'>750000</td><td>t</td><td class='n'>0.528</td><td>硅酸盐水泥熟料（工艺过程）</td><td class='n'>396000.0000</td><td>台账/结算单</td><td>熟料产量 75 万 t（生产月报）</td><td>EV-ce_clinker</td></tr><tr><td>煤粉燃烧</td><td>范围一</td><td>燃料燃烧</td><td class='n'>120000</td><td>t</td><td class='n'>2.2454</td><td>一般烟煤燃烧（国家因子库2024）</td><td class='n'>269448.0000</td><td>发票/账单</td><td>煤粉消耗 12 万 t（采购结算单）</td><td>EV-ce_coal</td></tr><tr><td>替代原料碳酸盐分解</td><td>范围一</td><td>工艺过程</td><td class='n'>15000</td><td>t</td><td class='n'>0.44</td><td>方解石、文石和石灰石（CaCO₃） 分解（碳酸盐使用）</td><td class='n'>6600.0000</td><td>台账/结算单</td><td>替代原料 1.5 万 t（投料台账）</td><td>EV-ce_alt_lime</td></tr><tr><td>天然气燃烧</td><td>范围一</td><td>燃料燃烧</td><td class='n'>300</td><td>万m3</td><td class='n'>21.8403</td><td>天然气燃烧（国家因子库2024）</td><td class='n'>6552.0900</td><td>发票/账单</td><td>天然气 300 万 m3（燃气结算单）</td><td>EV-ce_ng</td></tr><tr><td>柴油燃烧</td><td>范围一</td><td>移动源</td><td class='n'>300</td><td>t</td><td class='n'>3.1606</td><td>柴油燃烧（国家因子库2024）</td><td class='n'>948.1800</td><td>发票/账单</td><td>柴油 300 t（加油发票/油耗台账）</td><td>EV-ce_diesel</td></tr><tr><td>外购电力</td><td>范围二</td><td>外购电力</td><td class='n'>8000</td><td>万kWh</td><td class='n'>4.878</td><td>辽宁电力平均二氧化碳排放因子（2023年）</td><td class='n'>39024.0000</td><td>发票/账单</td><td>外购电 8000 万 kWh（电费单/关口表）</td><td>EV-ce_elec</td></tr><tr><td>外购热力 / 蒸汽</td><td>范围二</td><td>外购热力/蒸汽</td><td class='n'>120000</td><td>GJ</td><td class='n'>0.11</td><td>外购热力/蒸汽（官方推荐值）</td><td class='n'>13200.0000</td><td>发票/账单</td><td>外购蒸汽 12 万 GJ（热力结算单）</td><td>EV-ce_heat</td></tr></tbody></table>
+
+<h2>附录B 数据来源与凭证索引</h2>
+<table class=''><thead><tr><th>排放源</th><th>数据来源</th><th>备注/凭证号</th><th>因子/依据</th><th>证据编号</th></tr></thead><tbody><tr><td>熟料工艺过程</td><td>台账/结算单</td><td>熟料产量 75 万 t（生产月报）</td><td>国家温室气体排放因子数据库（2024年行业企业版）工业生产过程：硅酸盐水泥熟料 0.528 tCO2/t</td><td>EV-ce_clinker</td></tr><tr><td>煤粉燃烧</td><td>发票/账单</td><td>煤粉消耗 12 万 t（采购结算单）</td><td>国家温室气体排放因子数据库（2024年行业企业版）燃料燃烧·化石燃料：一般烟煤 94.6 tCO2/TJ（IPCC 2006 清单指南缺省值）</td><td>EV-ce_coal</td></tr><tr><td>替代原料碳酸盐分解</td><td>台账/结算单</td><td>替代原料 1.5 万 t（投料台账）</td><td>国家温室气体排放因子数据库（2024年行业企业版）工业生产过程：方解石、文石和石灰石（CaCO₃） 0.44 tCO2/t</td><td>EV-ce_alt_lime</td></tr><tr><td>天然气燃烧</td><td>发票/账单</td><td>天然气 300 万 m3（燃气结算单）</td><td>国家温室气体排放因子数据库（2024年行业企业版）燃料燃烧·化石燃料：天然气 56.1 tCO2/TJ（IPCC 2006 清单指南缺省值）</td><td>EV-ce_ng</td></tr><tr><td>柴油燃烧</td><td>发票/账单</td><td>柴油 300 t（加油发票/油耗台账）</td><td>国家温室气体排放因子数据库（2024年行业企业版）燃料燃烧·化石燃料：柴油 74.1 tCO2/TJ（IPCC 2006 清单指南缺省值）</td><td>EV-ce_diesel</td></tr><tr><td>外购电力</td><td>发票/账单</td><td>外购电 8000 万 kWh（电费单/关口表）</td><td>生态环境部、国家统计局公告 2025 年第 47 号，附件《2023年电力二氧化碳排放因子》表3 省级电力平均二氧化碳排放因子，辽宁 0.4878 kgCO2/kWh（官网 PDF 逐字核对）</td><td>EV-ce_elec</td></tr><tr><td>外购热力 / 蒸汽</td><td>发票/账单</td><td>外购蒸汽 12 万 GJ（热力结算单）</td><td>GB/T 32151 行业指南与各省环评技术导则通用推荐值：热力排放因子无实测数据时取 0.11 tCO2/GJ</td><td>EV-ce_heat</td></tr></tbody></table>
+
+<div class="footer">8795 企业碳管理 · 内部审定稿 · 报告编号 WFR20261224112954 · 生成 2026-12-24 11:29:54<br>
+本文件由程序生成；数据更正、复核意见或批准变更后应重新生成新版本。</div>
+</div></body></html>
